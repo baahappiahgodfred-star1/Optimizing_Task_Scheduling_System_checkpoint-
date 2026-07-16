@@ -21,3 +21,6 @@ each task has:
 - sorting: O(n log n)
 - grouping: O(n)
 - overlap detection: O(n)
+
+## Author
+**Godfred Appiah Baah**
